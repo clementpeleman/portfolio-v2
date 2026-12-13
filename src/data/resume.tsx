@@ -169,6 +169,8 @@ export const DATA = {
       href: "https://tack.peleman.io",
       dates: "2026 - Present",
       active: true,
+      summary:
+        "Open-source visual feedback tool for agencies reviewing preview sites with clients. Click any element to leave a comment with screenshot, CSS selector, and browser context—no account needed.",
       description:
         "Open-source feedback tool for agencies that review preview sites with clients. A reviewer clicks an element on the page and leaves a comment, without needing an account. The comment lands in an inbox together with the element, its CSS selector, a screenshot, the viewport and the browser, so nobody has to ask what was meant. Review links proxy any preview with the widget already injected, and a browser extension covers sites you can't edit. Self-hosted with Docker and SQLite, with an optional AI inbox that labels comments and groups duplicates.",
       tags: [
@@ -205,6 +207,8 @@ export const DATA = {
       href: "",
       dates: "2026",
       active: true,
+      summary:
+        "Interactive 5G NTN demo dashboard visualizing a LEO satellite pass on a 3D Earth view, synchronized with Doppler and delay compensation plots, radio metrics, and an event log.",
       description:
         "Interactive demonstration dashboard built for a satellite communications company to visualize a 5G Non-Terrestrial Network (NTN) link over a Low Earth Orbit (LEO) pass. Designed and built end-to-end: a 3D Three.js Earth view tracks the satellite geometry between gateway and terminal, synchronized on a single timeline with Doppler and delay compensation plots, radio link metrics, a rule-based link-state chain, and an event log. Supports both live Prometheus telemetry and replay of recorded passes. Screenshots use synthetic placeholder data.",
       tags: [
@@ -291,6 +295,8 @@ export const DATA = {
       href: "https://getnimbo.peleman.io",
       dates: "2025 - Present",
       active: true,
+      summary:
+        "Belgian GDPR-compliant cloud workspace combining invoicing, CRM, document management, and secure file storage for small businesses.",
       description:
         "A Belgian cloud platform with invoicing, CRM, document management and secure file storage in one workspace. Made for small businesses that want their data hosted in Belgium and GDPR compliant. Has a marketplace for integrations and works in multiple languages.",
       tags: [
@@ -321,6 +327,8 @@ export const DATA = {
       href: "https://tipple.wine/",
       dates: "2025",
       active: true,
+      summary:
+        "Wine management platform for restaurants with AI menu scanning and wine pairings, inventory tracking, wine card templates, and supplier ordering.",
       description:
         "A wine management platform for restaurants. Upload a menu and get AI wine pairings, track inventory and cost, generate wine cards from several templates, and order from suppliers, all from one dashboard. Menu scanning runs on the Google Vision API; the pairings come from a custom kNN model.",
       tags: [
@@ -382,6 +390,8 @@ export const DATA = {
       href: "https://www.h16.be",
       dates: "2022 - 2026",
       active: true,
+      summary:
+        "Website for a construction coordination and property development firm near Ghent, rebuilt in 2026 on Next.js with a self-hosted Strapi CMS.",
       description:
         "Site for H16, a small construction coordination and property development firm near Ghent. I built the first version in 2022 and redid the design and code in 2026. It runs on Next.js with Strapi as the CMS, so they can add projects themselves, and is self-hosted on Hetzner. Logo and typography by chilli.be.",
       tags: [

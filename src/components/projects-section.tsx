@@ -10,6 +10,7 @@ interface Project {
   href?: string;
   dates: string;
   active?: boolean;
+  summary?: string;
   description: string;
   tags: readonly string[];
   links?: readonly {
@@ -56,7 +57,7 @@ export function ProjectsSection({ projects, blurFadeDelay }: ProjectsSectionProp
             <ProjectCard
               href={project.href}
               title={project.title}
-              description={project.description}
+              description={project.summary ?? project.description}
               dates={project.dates}
               tags={project.tags}
               image={project.image}
