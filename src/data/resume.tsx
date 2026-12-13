@@ -200,6 +200,30 @@ export const DATA = {
         "/projects/tack/selfhost.png",
       ],
     },
+    {
+      title: "5G NTN Satellite Link Dashboard",
+      href: "",
+      dates: "2026",
+      active: true,
+      description:
+        "Interactive demonstration dashboard built for a satellite communications company to visualize a 5G Non-Terrestrial Network (NTN) link over a Low Earth Orbit (LEO) pass. Designed and built end-to-end: a 3D Three.js Earth view tracks the satellite geometry between gateway and terminal, synchronized on a single timeline with Doppler and delay compensation plots, radio link metrics, a rule-based link-state chain, and an event log. Supports both live Prometheus telemetry and replay of recorded passes. Screenshots use synthetic placeholder data.",
+      tags: [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "Tailwind CSS",
+        "Express",
+        "Prometheus",
+      ],
+      links: [],
+      image: "/projects/ntn-dashboard/thumbnail.png",
+      video: "",
+      images: [
+        "/projects/ntn-dashboard/thumbnail.png",
+        "/projects/ntn-dashboard/link-state.png",
+        "/projects/ntn-dashboard/event-log.png",
+      ],
+    },
         {
       title: "LVQ - Wine Shop Website",
       href: "https://lvq.wine",
